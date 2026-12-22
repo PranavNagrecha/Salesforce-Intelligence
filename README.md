@@ -13,6 +13,8 @@
 
 # sf-intelligence
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pranavnagrecha-salesforce-intelligence-0fd0e27a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pranavnagrecha-salesforce-intelligence-0fd0e27a)
+
 **Know what breaks before you change Salesforce.** Ask the AI assistant you already use about your org. sf-intelligence runs on your computer, never writes to your org, and every answer names the components it came from.
 
 <p align="center"><img src="assets/demo.gif" alt="A question typed into an AI assistant: can I delete Project__c.Risk_Score__c? The answer: not safe, blocking; the Apex handler writes it, its test reads it, the Residential layout shows it; every line cites a component." width="820"></p>
